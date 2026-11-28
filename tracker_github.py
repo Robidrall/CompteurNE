@@ -966,7 +966,7 @@ def run():
         
     # --- TEXTE DYNAMIQUE DE L'OBJECTIF DANS LE TWEET ---
     if prochain_cap == PALIER_OBJECTIF:
-        ligne_objectif = f"Cap {prochain_cap // 1000}k avant d'être le premier parti de France en nombre d'adhérents ({jauge_txt}) :\n"
+        ligne_objectif = f"Cap {prochain_cap // 1000}k ({jauge_txt}) :\n"
     else:
         ligne_objectif = f"Cap {cap_precedent // 1000}k ➔ {prochain_cap // 1000}k ({jauge_txt}) :\n"
 
