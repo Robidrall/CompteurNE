@@ -15,7 +15,7 @@ import tweepy
 
 # --- Paramètres généraux ---
 PAS_CAP = 10000        # Paliers automatiques normaux tous les 10 000 adhérents
-PALIER_OBJECTIF = 113000 # Palier spécifique
+PALIER_OBJECTIF = 200000 # Palier spécifique
 TAILLE_BARRE = 8       # Longueur de la jauge textuelle
 
 # API ouvertes
